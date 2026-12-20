@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apk": "https://raw.githubusercontent.com/Fumas/teises-sekiklis/main/Teises-sekiklis-1.9.apk",
-  "sha256": "ba5d127931f926d00890dbd488d147b98f523da4f00bb4866589ab13ae62da4c",
-  "pakeitimai": "• Atidarius rodomi išsaugoti aktai; serveris tikrinamas automatiškai tik jei nuo paskutinio patikrinimo praėjo daugiau nei 12 val. (⟳ – bet kada).\n• Jei nėra ryšio, klaida rodoma tik viršutinėje eilutėje, be iššokančio lango."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apk": "https://raw.githubusercontent.com/Fumas/teises-sekiklis/main/Teises-sekiklis.apk",
+  "sha256": "9f03d1c2d2db2b89d3db11239af8af97101079e9546b2849bd2db4c8f102133c",
+  "pakeitimai": "Programėlė pati praneša apie naujas versijas ir jas įdiegia."
 }
